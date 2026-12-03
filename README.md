@@ -82,12 +82,12 @@ Associate capstone: a financial analytics and budgeting system built with **Pand
 
 ## 📈 GitHub Stats
 
-![Silas's GitHub stats](https://github-readme-stats.vercel.app/api?username=Microgoober&show_icons=true&theme=default&hide_rank=true)
+![Silas's GitHub stats](https://github-stats-extended.vercel.app/api?username=Microgoober&show_icons=true)
 
 ---
 
 ## 🤝 Let's Connect
-- 📄 [Resume / CV](https://github.com/Microgoober/Microgoober/blob/main/Silas_McCloud_CV.pdf)
+- 📄 [Resume / CV](https://github.com/Microgoober/Microgoober/blob/main/Silas%20McCloud%20-%20CV.pdf)
 - 💼 [LinkedIn](https://www.linkedin.com/in/silas-mccloud-468922271/)
 - 📧 [silasmccloud@gmail.com](mailto:silasmccloud@gmail.com)
 - 🌐 [Personal website / portfolio (WIP)]()
