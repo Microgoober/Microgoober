@@ -58,13 +58,13 @@ Group project where I implemented **enemy AI** (A* pathfinding, ranged combat, f
 ### 💰 BVB — Financial Analytics System
 Associate capstone: a financial analytics and budgeting system built with **Pandas, NumPy, and Matplotlib**. Implemented expense breakdown and visualization features, and presented the system in technical demos.
 `Python` `Pandas` `Matplotlib` `Data Viz`
-👉 [View repo]()
+👉 [View repo](https://github.com/Microgoober/SLP-BVB)
 
 ### 🖥️ Home Lab Website — Self-Hosted Website For Personal Development (WIP)
   I am currently working on setting up a website to Showcase my computer science  projects, my other Hobbies. This will be a good spot for me to host any small games I develop or software tools. This is currently a work in progress and is  currently not hosted for the public.
 `Linux` `Docker` `Raspberry Pi` `Bash`
-👉 [View repo]()
-👉 [View Website]()
+👉 [View repo (WIP)]()
+👉 [View Website(WIP)]()
 
 ---
 
@@ -74,16 +74,9 @@ Associate capstone: a financial analytics and budgeting system built with **Pand
 |------|---------------|-------|
 | [Project Power](https://github.com/martigab000/power-engine) | Full-stack search engine + crawler + data viz | Flask, MongoDB, BM25 |
 | [BRogue](https://github.com/ericholtz/Brogue) | Game AI, pathfinding, collaborative Git workflow | C++, Git |
-| [BVB]() | Data analysis & financial visualization | Python, Pandas, Matplotlib |
+| [BVB](https://github.com/Microgoober/SLP-BVB) | Data analysis & financial visualization | Python, Pandas, Matplotlib |
 | [Digit Recognition via Clustering](https://github.com/AlexanderTCSE/CS437Final) | Data analysis & Mechin Learning | Python, Pandas, sklearn |
 | [Self-Hosted Website]() | (WIP) | (WIP) |
-
-
-**Example pin** (how to set it up):
-1. Go to your GitHub profile page.
-2. Click **Customize your pins** (top-right of the pinned section).
-3. Select up to 6 repositories — prioritize ones with a polished README, a screenshot/GIF, and a clear description.
-4. For each pinned repo, add a short **repo description** and relevant **topics** (e.g. `information-retrieval`, `flask`, `game-ai`).
 
 ---
 
@@ -94,7 +87,7 @@ Associate capstone: a financial analytics and budgeting system built with **Pand
 ---
 
 ## 🤝 Let's Connect
-
+- 📄 [Resume / CV](https://github.com/Microgoober/Microgoober/blob/main/Silas_McCloud_CV.pdf)
 - 💼 [LinkedIn](https://www.linkedin.com/in/silas-mccloud-468922271/)
 - 📧 [silasmccloud@gmail.com](mailto:silasmccloud@gmail.com)
-- 🌐 [Personal website / portfolio]()
+- 🌐 [Personal website / portfolio (WIP)]()
